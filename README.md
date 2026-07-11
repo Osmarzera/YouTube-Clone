@@ -42,7 +42,7 @@ python -m venv .venv
 
 .\.venv\Scripts\Activate.ps1
 
-pip install -e .
+python -m pip install -e .
 
 cd youtube
 
