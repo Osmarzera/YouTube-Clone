@@ -36,6 +36,8 @@ IMAGEKIT_PRIVATE_KEY=your_private_key
 
 ```on powershell in the cloned repository folder:
 
+on powershell in the cloned repository folder:
+
 python -m venv .venv
 
 .\.venv\Scripts\Activate.ps1
