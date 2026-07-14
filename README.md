@@ -12,6 +12,7 @@ It allows users to register, log in, upload videos, browse content, and interact
 - Video upload with thumbnail support
 - Basic like/dislike interaction
 - Simple responsive UI for browsing and watching content
+- Simple git Actions integration running basic tests when new code is pushed to main
 
 ## Technologies used
 
